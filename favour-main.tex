@@ -1,0 +1,261 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    {\Huge \scshape Favour Oyelami} \\ \vspace{1pt}
+    % Lagos Nigeria \\ \vspace{1pt}
+    \small \raisebox{-0.1\height}\faPhone\ +2348167187102 ~ \href{mailto:x@gmail.com}{\raisebox{-0.2\height}\faEnvelope\  \underline{oyelamifiyin@gmail.com}} ~ 
+    \href{https://linkedin.com/in//}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/favour-oyelami-29b607a1}}  ~
+    \href{https://github.com/}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/Fiyinfoluwa6}}
+    \vspace{-8pt}
+\end{center}
+
+%------RELEVANT COURSEWORK-------
+\section{Core Competencies}
+    %\resumeSubHeadingListStart
+        \begin{multicols}{4}
+            \begin{itemize}[itemsep=-5pt, parsep=3pt]
+                \item\small Credit Risk
+                \item Machine Learning/NLP
+                \item MLOps/DataOps
+                \item Domain Expertise
+                \item Data  Engineering
+                \item AI Engineering \& GenAI
+                \item Data Structures
+                \item Business Intelligence
+            \end{itemize}
+        \end{multicols}
+        \vspace*{2.0\multicolsep}
+    %\resumeSubHeadingListEnd
+%-----------PROFESSIONAL SUMMARY-----------
+\section{Professional Summary}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+        
+     Lead Data Scientist with over 6 years of experience delivering data-driven solutions across financial services, telecoms, and marketing technology. Proven expertise in credit risk modeling, customer behavior analytics, and end-to-end machine learning systems, from development to production and monitoring. Track record of driving measurable business impact, including increasing loan uptake by 12\%. Demonstrates leadership in cross-functional initiatives, strong collaborator with product, risk, and engineering teams, known for translating complex data insights into practical solutions that improve customer experience and revenue outcomes. 
+    
+    }}
+ \end{itemize}
+ \vspace{-16pt}
+
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Interswitch Group}{April 2024 -- Present}
+      {Lead Data Scientist}{Lagos, State}
+      \resumeItemListStart
+        \resumeItem{Led the development of a real-time credit portfolio intelligence platform in Flask/MongoDB with a Early Warning System (EWS) that flags loans due within 72 hours and escalates critical defaults at 30+ overdue days, integrated with In-house llm(Claude Opus) to generate grounded borrower risk assessments and lender recommendations from live portfolio data.}
+        \resumeItem{Optimized existing company’s credit scoring model, improving the ROC-AUC metric from 67\% to 71\%, this improved risk differentiation and reduced lending exposure to high-risk borrower.}
+        \resumeItem{Led the development of a rule-based scorecard using customer loan and transaction features, helping to categorize users by credit and transaction behavior, enabling Product and Risk teams to make more informed decisions, and contributing to a 12\% increase in loan uptake.}
+        \resumeItem{Led the development of a loan portfolio analysis dashboard that enabled successful loan reconciliation for top lenders like Migo, XtraCash, aligning loan records across systems and contributing to a measurable decrease in unresolved loans.}
+        \resumeItem{Integrated opay, moniepoint and palmpay customer accounts into existing customer transaction database, resulting in a 15\% average increase in total customer account volume.}
+        \resumeItem{Deployed Evidently AI on company large-scale cluster to monitor data drift and model performance drift, improving model reliability.}
+        \resumeItem{Developed and maintained a loan retention and churn analytics dashboard using historical data to track at-risk borrowers, directly informing strategies to improve retention}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Bluechip Technologies, Ltd}{Apr 2022 -- Mar 2024}
+      {Senior Data Scientist- Consultant}{Lagos, State}
+      \resumeItemListStart
+        \resumeItem{Led and managed the building and implementation of a Transaction Classifier (NLP) model using machine learning to categorize customer transactions accurately with a classification success rate of 98\%.}
+        \resumeItem{Conducted in-depth analysis of subscribers browsing transactions history, to deliver valuable insights to MTN Nigeira stakeholders.}
+        \resumeItem{Developed a chatbot for Wema Wiki utilizing RAG techniques, achieving an accuracy rate of 93\% and latency of 88\%.}
+        \resumeItem{Developed and deployed advanced machine learning model for CBN eNaira, including a Customer Lifetime Value (CLV) predictor, Forecasting capital transfers and loan repayments to improve financial planning and decision-making.}
+        \resumeItem{Led MLOps workflows with Airflow and Docker, optimizing model deployment and maintaining low-latency endpoint
+APIs for real-time predictions}
+     \resumeItemListEnd
+
+   \resumeSubheading
+      {Terragon Group, Ltd}{Jul 2021 -- Mar 2022}
+      {Data Scientist}{Lagos, State}
+      \resumeItemListStart
+        \resumeItem{Analysed extensive supply-side telecom data comprising over 80 million subscribers, providing key insight into demographic, technographic, and socio-economic trends, which were presented to relevant stakeholders.}
+        \resumeItem{Engineered a customised Named Entity Recognition model employing Spacy that successfully extracted entities from transactional text, resulting in significant process automation.}
+        \resumeItem{Conducted A/B experiments, optimising campaign strategies to maximise reach effectiveness.}
+        \resumeItem{Created insightful Dashboards using AWS QuickSight, leveraging output tables to monitor daily consistency metrics.}
+     \resumeItemListEnd
+
+    \resumeSubheading
+      {Renmoney MFB}{Jan 2020 -- Jun 2021}
+      {Data Scientist}{Lagos, State}
+      \resumeItemListStart
+        \resumeItem{Built credit risk scorecards with ML, deploying them via RESTful APIs to streamline loan underwriting processes for
+real-time decisions.}
+        \resumeItem{Developed and maintain a customer propensity model to improve collections processes with Machine Learning.}
+        \resumeItem{Contributed to the drafting of policy documents and codes for underwriting process automation.}
+    \resumeItemListEnd
+    
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming \& Databases}{: Python, SQL, PySpark, RDS, SQL Server, Athena} \\
+     \textbf{Cloud \& Storage}{: AWS (S3, Glue, EMR, SageMaker, EC2), Azure (ML Studio, Functions, DevOps, App Service),Apache Hadoop (HDFS, Hive)} \\
+     \textbf{ML/AI Tools}{: Scikit-learn, MLlib, NLTK, Spacy, OpenAI API's, Aws Bedrock, MLflow, Evidently AI, Pinecone} \\
+     \textbf{Visualization \& BI}{: Power BI, QuickSight, Looker Studio} \\
+     \textbf{MLOps \& Model Deployment}{: Docker, MongoDb, Airflow, Jenkins, GitHub, Bitbucket, FastAPI, Flask, Streamlit} \\
+    }}
+ \end{itemize}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Ibadan}{Mar. 2018 -- Jan 2021}
+      {Master of Science in Computer Science}{Oyo State, Nigeria}
+    \resumeSubheading
+      {Bowen University}{Aug. 2011 -- June 2015}
+      {Bachelor of Science in Computer Science}{Osun State, Nigeria}
+  \resumeSubHeadingListEnd
+\vspace{0.2pt}
+
+
+%-----------TRAINING AND CERTIFICATIONS-----------
+\section{Training and Certifications}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Udacity}{}
+      {Data Science Nanodegree}{2020}
+  \resumeSubHeadingListEnd
+\vspace{0.2pt}
+
+%-----------Volunteering-----------
+\section{Community and Recognition}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Amazon Web Services}{}
+      {Community Builder}{2022 - Present}
+  \resumeSubHeadingListEnd
+\end{document}
+
+
+
+
+
