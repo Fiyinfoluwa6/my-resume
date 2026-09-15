@@ -1,0 +1,34 @@
+name: Build Resume PDF
+
+on:
+  push:
+    paths:
+      - "favour-main.tex"
+      - ".github/workflows/build-resume.yml"
+  pull_request:
+    paths:
+      - "favour-main.tex"
+      - ".github/workflows/build-resume.yml"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Compile LaTeX document
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: favour-main.tex
+          # latexmk (the action default) runs pdflatex the right number of
+          # times to resolve references and settle the layout.
+          latexmk_use_xelatex: false
+
+      - name: Upload PDF artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: favour-resume-pdf
+          path: favour-main.pdf
+          if-no-files-found: error
