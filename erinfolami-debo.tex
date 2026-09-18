@@ -1,0 +1,220 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Adebowale Timothy Erinfolami} \\ \vspace{2pt}
+    \small Business Intelligence Manager $|$ Data Analytics Leader $|$ Power BI \& SQL Specialist \\ \vspace{3pt}
+    \small \raisebox{-0.1\height}\faMapMarker\ Lagos, Nigeria ~ $|$ ~
+    \raisebox{-0.1\height}\faPhone\ +234 906 000 3882 ~ $|$ ~
+    \href{mailto:erinfolamitimothy@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{erinfolamitimothy@gmail.com}} ~ $|$ ~
+    \href{https://linkedin.com}{\raisebox{-0.2\height}\faLinkedin\ \underline{LinkedIn}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------PROFESSIONAL SUMMARY-----------
+\section{Professional Summary}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+    Results-driven Data \& BI professional with 5+ years leading analytics initiatives across insurance and pension operations, with growing experience directing cross-functional reporting strategy. Proven track record championing enterprise data warehouse and Power BI transformation programs, cutting reporting turnaround by 60\%, and building the KPI frameworks that inform executive decision-making. Skilled at translating business requirements into scalable BI solutions, driving data governance adoption, and developing analytics capability across teams ready to step into a Business Intelligence / Analytics Manager role.
+    }}
+ \end{itemize}
+ \vspace{-14pt}
+
+%-----------CORE COMPETENCIES-----------
+\section{Core Competencies}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Leadership}{: Analytics Strategy, Team Training \& Enablement, Data Governance, Stakeholder Management, Cross-Functional Collaboration, Change Management} \\ \vspace{2pt}
+     \textbf{Technical}{: SQL, Power BI (DAX, Power Query/M), Excel (Advanced), ETL, Python (Basic), Data Modelling} \\ \vspace{2pt}
+     \textbf{Analytical}{: KPI Design, Root Cause Analysis, Trend Analysis, Data Validation, Dashboard Development} \\ \vspace{2pt}
+     \textbf{Domain}{: Insurance Analytics (Claims, Policies, Renewals, Premiums), Pension Fund Data, Financial Reporting, Regulatory Compliance (PenCom/RMAS)}
+    }}
+ \end{itemize}
+ \vspace{-8pt}
+
+%-----------PROFESSIONAL EXPERIENCE-----------
+\section{Professional Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Custodian Investment Plc}{Dec 2022 -- Present}
+      {Application \& Data Analyst}{Lagos, Nigeria}
+      \resumeItemListStart
+        \resumeItem{Championed the Data Warehouse and Analytics workstream of the company's digital transformation initiative, improving decision-making visibility across 5 subsidiaries in a role increasingly involving analytics strategy and roadmap input.}
+        \resumeItem{Designed and deployed 25+ Power BI dashboards using DAX and Power Query, automating reporting pipelines and cutting manual reporting turnaround time by 60\%.}
+        \resumeItem{Analyzed insurance, pension, and financial datasets (claims, policies, renewals, premiums) to surface risk trends and growth opportunities, informing decisions across 15 business units.}
+        \resumeItem{Partnered with senior stakeholders across Claims, Underwriting, Finance, and Customer Service to define and standardize enterprise KPIs, improving reporting accuracy by 95\%.}
+        \resumeItem{Directed collaboration with Data Engineering to redesign ETL processes, improving data quality and reliability across core reporting systems.}
+        \resumeItem{Led data governance and analytics adoption, training over 30 staff across business units and subsidiaries on self-service analytics and building internal BI capability ahead of a formal management remit.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {CrusaderSterling Pensions Ltd}{Jan 2021 -- Nov 2022}
+      {Application Analyst}{Lagos, Nigeria}
+      \resumeItemListStart
+        \resumeItem{Validated daily and monthly RMAS regulatory reports using SQL, ensuring PenCom compliance accuracy for 98\% of Pension Fund Operators.}
+        \resumeItem{Delivered technical support and data validation for mission-critical financial applications, maintaining 90\% uptime and service availability.}
+        \resumeItem{Drove reporting automation initiatives that improved accuracy and timeliness of monthly pension submissions by 40\%.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-14pt}
+
+%-----------KEY PROJECTS-----------
+\section{Key Projects \& Strategic Contributions}
+ \begin{itemize}[leftmargin=0.15in]
+    \resumeItem{\textbf{Motor Premium Analysis Dashboard:} Directed design of a Power BI solution tracking retention via policy count and premium trends, used by the Motor committee for renewal strategy.}
+    \resumeItem{\textbf{Claims Analysis Dashboard:} Identified key cost drivers in claims processing, contributing to a 40\% efficiency gain in claims turnaround.}
+    \resumeItem{\textbf{Pension Benefit Automation:} Automated fund movement, payment returns, and retiree payroll reporting, saving an estimated 3 hours/week in manual effort.}
+    \resumeItem{\textbf{Life Insurance Channel \& Agent Performance Dashboard:} Delivered insight-driven reporting on premium growth and agent productivity, adopted by 5 regional teams.}
+    \resumeItem{\textbf{Enterprise Data Warehouse (EDW) Initiative:} Led analytics implementation integrating 4 data sources, establishing the reporting backbone for executive decision-making.}
+ \end{itemize}
+\vspace{-6pt}
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     Microsoft PL-300 (Power BI Data Analyst) --- In Progress, expected October 2026 \\ \vspace{2pt}
+     Data Analytics: Microsoft Power BI --- GoMyCode \\ \vspace{2pt}
+     Querying Data with Transact-SQL --- New Horizons \\ \vspace{2pt}
+     ITIL v4 Foundation --- New Horizons \\ \vspace{2pt}
+     CompTIA A+ --- New Horizons
+    }}
+ \end{itemize}
+ \vspace{-8pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Bowen University}{2015}
+      {B.Sc. Computer Science (Second Class)}{Iwo, Osun State, Nigeria}
+  \resumeSubHeadingListEnd
+\vspace{-14pt}
+
+%-----------LEADERSHIP & COMMUNITY-----------
+\section{Leadership \& Community Involvement}
+ \begin{itemize}[leftmargin=0.15in]
+    \resumeItem{\textbf{Head of Protocol, SBC (2025 -- Present):} Coordinate logistics, planning, and stakeholder management for major church events and programs, managing volunteer teams.}
+    \resumeItem{\textbf{Outstanding Youth of the Year (2024):} Recognized for exemplary leadership, service, and community impact.}
+    \resumeItem{\textbf{Social Secretary, Youth Fellowship:} Led youth engagement initiatives to strengthen collaboration and participation.}
+ \end{itemize}
+
+\end{document}
