@@ -5,7 +5,7 @@
 % License : MIT
 %------------------------
 
-\documentclass[letterpaper,11pt]{article}
+\documentclass[a4paper,11pt]{article}
 
 \usepackage{latexsym}
 \usepackage[empty]{fullpage}
@@ -136,13 +136,13 @@
     %\resumeSubHeadingListStart
         \begin{multicols}{4}
             \begin{itemize}[itemsep=-5pt, parsep=3pt]
-                \item\small Credit Risk
+                \item\small AI Strategy \& Infrastructure
                 \item Machine Learning/NLP
                 \item MLOps/DataOps
-                \item Domain Expertise
-                \item Data  Engineering
-                \item AI Engineering \& GenAI
-                \item Data Structures
+                \item Credit Risk
+                \item Data Engineering
+                \item Generative AI \& RAG
+                \item Agentic Workflows
                 \item Business Intelligence
             \end{itemize}
         \end{multicols}
@@ -153,7 +153,7 @@
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
         
-     Lead Data Scientist with over 6 years of experience delivering data-driven solutions across financial services, telecoms, and marketing technology. Proven expertise in credit risk modeling, customer behavior analytics, and end-to-end machine learning systems, from development to production and monitoring. Track record of driving measurable business impact, including increasing loan uptake by 12\%. Demonstrates leadership in cross-functional initiatives, strong collaborator with product, risk, and engineering teams, known for translating complex data insights into practical solutions that improve customer experience and revenue outcomes. 
+     Senior AI Lead with over 6 years of experience delivering AI and machine learning solutions across financial services, telecoms, and marketing technology. Expertise in enterprise AI strategy and infrastructure, generative AI (LLMs, RAG, agentic workflows), credit risk modeling, and end-to-end machine learning systems from development to production monitoring. Track record of measurable business impact, including a 12\% increase in loan uptake. Strong collaborator with product, risk, and engineering teams, known for translating complex technical requirements into practical, compliant solutions. 
     
     }}
  \end{itemize}
@@ -163,31 +163,30 @@
   \resumeSubHeadingListStart
 
     \resumeSubheading
-      {Access Bank Nigeria}{August 2025 -- Present}
-      {Lead Data Scientist}{Lagos, Nigeria}
+      {Access Bank}{Aug 2025 -- Present}
+      {Senior AI Lead}{Africa}
       \resumeItemListStart
-        % TODO: replace the bullets below with your real Access Bank work
-        \resumeItem{TODO: Add key responsibility / accomplishment at Access Bank}
-        \resumeItem{TODO: Add key responsibility / accomplishment at Access Bank}
-        \resumeItem{TODO: Add key responsibility / accomplishment at Access Bank}
+        \resumeItem{Architected the bank's sovereign on-premise AI Factory roadmap to migrate conversational AI, RAG, document intelligence, agentic workflows, and voice automation off external cloud APIs (Azure OpenAI), ensuring full compliance with Central Bank of Nigeria (CBN) data localization directives.}
+        \resumeItem{Modeled 5-year enterprise AI workload sizing and SLA benchmarks, defining capacity across 50--1,000+ users per initiative, 5--100 peak concurrent sessions, and up to $\sim$120 peak requests per minute (RPM) with typical contexts of 5,800 tokens (scaling to 8K--16K input tokens for document-intensive workloads).}
+        \resumeItem{Established production latency and throughput targets for tiered inference, mandating Time-to-First-Token (TTFT) of $<$1s to 2--5s and end-to-end (E2E) response times of $<$5s for interactive chat, up to 60--120s for complex analytical and agentic workflows.}
       \resumeItemListEnd
 
     \resumeSubheading
-      {Interswitch Group}{April 2024 -- July 2025}
-      {Lead Data Scientist}{Lagos, Nigeria}
+      {Interswitch Group}{Apr 2024 -- Jul 2025}
+      {Senior AI Lead}{Africa}
       \resumeItemListStart
-        \resumeItem{Led the development of a real-time credit portfolio intelligence platform in Flask/MongoDB with a Early Warning System (EWS) that flags loans due within 72 hours and escalates critical defaults at 30+ overdue days, integrated with In-house llm(Claude Opus) to generate grounded borrower risk assessments and lender recommendations from live portfolio data.}
-        \resumeItem{Optimized existing company’s credit scoring model, improving the ROC-AUC metric from 67\% to 71\%, this improved risk differentiation and reduced lending exposure to high-risk borrowers.}
-        \resumeItem{Led the development of a rule-based scorecard using customer loan and transaction features, helping to categorize users by credit and transaction behavior, enabling Product and Risk teams to make more informed decisions, and contributing to a 12\% increase in loan uptake.}
-        \resumeItem{Led the development of a loan portfolio analysis dashboard that enabled successful loan reconciliation for top lenders like Migo, XtraCash, aligning loan records across systems and contributing to a measurable decrease in unresolved loans.}
-        \resumeItem{Integrated opay, moniepoint and palmpay customer accounts into existing customer transaction database, resulting in a 15\% average increase in total customer account volume.}
-        \resumeItem{Deployed Evidently AI on company large-scale cluster to monitor data drift and model performance drift, improving model reliability.}
-        \resumeItem{Developed and maintained a loan retention and churn analytics dashboard using historical data to track at-risk borrowers, directly informing strategies to improve retention}
+        \resumeItem{Led the development of a real-time credit portfolio intelligence platform (Flask, MongoDB) with an Early Warning System (EWS) that flags loans due within 72 hours and escalates critical defaults at 30+ days overdue, integrated with an in-house LLM (Claude Opus) to generate grounded borrower risk assessments and lender recommendations from live portfolio data.}
+        \resumeItem{Deployed Evidently AI on a large-scale cluster to monitor data drift and model performance drift across production ML models, improving model reliability.}
+        \resumeItem{Optimized the company's machine learning credit scoring model, improving ROC-AUC from 67\% to 71\%, which strengthened risk differentiation and reduced lending exposure to high-risk borrowers.}
+        \resumeItem{Led the development of a rule-based and ML-driven scorecard using customer loan and transaction features to segment users by credit and transaction behavior, enabling Product and Risk teams to make better-informed decisions and contributing to a 12\% increase in loan uptake.}
+        \resumeItem{Built a loan retention and churn analytics solution on historical data to identify at-risk borrowers, directly informing retention strategies.}
+        \resumeItem{Led the development of a loan portfolio analysis dashboard that enabled loan reconciliation for top lenders (including Migo and XtraCash), aligning loan records across systems and reducing unresolved loans.}
+        \resumeItem{Integrated OPay, Moniepoint, and PalmPay customer accounts into the existing customer transaction database, increasing total customer account volume by an average of 15\%.}
       \resumeItemListEnd
 
     \resumeSubheading
       {Bluechip Technologies, Ltd}{Apr 2022 -- Mar 2024}
-      {Senior Data Scientist- Consultant}{Lagos, Nigeria}
+      {Senior Data Scientist (Consultant)}{Lagos, Nigeria}
       \resumeItemListStart
         \resumeItem{Led and managed the building and implementation of a Transaction Classifier (NLP) model using machine learning to categorize customer transactions accurately with a classification success rate of 98\%.}
         \resumeItem{Conducted in-depth analysis of subscribers browsing transactions history, to deliver valuable insights to MTN Nigeria stakeholders.}
@@ -227,9 +226,9 @@ real-time decisions.}
     \small{\item{
      \textbf{Programming \& Databases}{: Python, SQL, PySpark, RDS, SQL Server, Athena} \\
      \textbf{Cloud \& Storage}{: AWS (S3, Glue, EMR, SageMaker, EC2), Azure (ML Studio, Functions, DevOps, App Service),Apache Hadoop (HDFS, Hive)} \\
-     \textbf{ML/AI Tools}{: Scikit-learn, MLlib, NLTK, Spacy, OpenAI API's, Aws Bedrock, MLflow, Evidently AI, Pinecone} \\
+     \textbf{ML/AI Tools}{: Scikit-learn, MLlib, NLTK, Spacy, OpenAI APIs, AWS Bedrock, MLflow, Evidently AI, Pinecone} \\
      \textbf{Visualization \& BI}{: Power BI, QuickSight, Looker Studio} \\
-     \textbf{MLOps \& Model Deployment}{: Docker, MongoDb, Airflow, Jenkins, GitHub, Bitbucket, FastAPI, Flask, Streamlit} \\
+     \textbf{MLOps \& Model Deployment}{: Docker, MongoDB, Airflow, Jenkins, GitHub, Bitbucket, FastAPI, Flask, Streamlit} \\
     }}
  \end{itemize}
 
@@ -238,10 +237,10 @@ real-time decisions.}
 \section{Education}
   \resumeSubHeadingListStart
     \resumeSubheading
-      {University of Ibadan}{Mar. 2018 -- Jan 2021}
+      {University of Ibadan}{Mar 2018 -- Jan 2021}
       {Master of Science in Computer Science}{Oyo State, Nigeria}
     \resumeSubheading
-      {Bowen University}{Aug. 2011 -- June 2015}
+      {Bowen University}{Aug 2011 -- Jun 2015}
       {Bachelor of Science in Computer Science}{Osun State, Nigeria}
   \resumeSubHeadingListEnd
 \vspace{0.2pt}
@@ -261,6 +260,6 @@ real-time decisions.}
   \resumeSubHeadingListStart
     \resumeSubheading
       {Amazon Web Services}{}
-      {Community Builder}{2022 - Present}
+      {Community Builder}{2022 -- Present}
   \resumeSubHeadingListEnd
 \end{document}
